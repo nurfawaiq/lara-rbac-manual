@@ -16,9 +16,24 @@ class DatabaseSeeder extends Seeder
         // User::factory(10)->create();
 
         User::factory()->create([
-            'name' => 'Admin',
-            'email' => 'admin@gmail.com',
-            'password' => bcrypt('admin'),
+            'name' => 'Super Admin',
+            'username' => 'super',
+            'email' => 'super@mail.com',
+            'password' => bcrypt('12345'),
         ]);
+        User::factory()->create([
+            'name' => 'Admin',
+            'username' => 'admin',
+            'email' => 'admin@mail.com',
+            'password' => bcrypt('12345'),
+        ]);
+        User::factory()->create([
+            'name' => 'User',
+            'username' => 'user',
+            'email' => 'user@mail.com',
+            'password' => bcrypt('12345'),
+        ]);
+
+        $this->call(RoleSeeder::class);
     }
 }

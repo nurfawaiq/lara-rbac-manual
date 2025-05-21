@@ -7,6 +7,11 @@ use Illuminate\Http\Request;
 
 class MahasiswaController extends Controller
 {
+    public function __construct()
+    {
+        
+    }
+
     public function index()
     {
         $mahasiswas = Mahasiswa::latest()->paginate(10);
