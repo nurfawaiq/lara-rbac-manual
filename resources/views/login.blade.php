@@ -14,7 +14,7 @@
             <div class="col-md-4">
                 <div class="card">
                     <div class="card-header text-center">
-                        <h3>Login Admin</h3>
+                        <h3>Login</h3>
                         <p>Masukkan username dan password</p>
                     </div>
                     <div class="card-body">
@@ -40,6 +40,9 @@
                             </div>
                             <button type="submit" class="btn btn-primary w-100">Login</button>
                         </form>
+                        <div class="mt-3 text-center">
+                            Belum punya akun? <a href="{{ route('register') }}">Daftar</a>
+                        </div>
                     </div>
                 </div>
             </div>
